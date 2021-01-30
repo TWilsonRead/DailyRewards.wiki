@@ -30,4 +30,4 @@ By default, players will not have permissions. They need permission "DailyReward
 
 This plugin is in no way perfect. There are certain limitations that you will face, such as some rewards (such as XP) not being currently accepted. I hope to address these in future updates, once I know what server owners want to add.
 
-If you encounter any bugs, crashes, limitations, or want to put forward a suggestion, please send me a message on Discord: Westbourne#6012
+If you encounter any bugs, crashes, limitations, or want to put forward a suggestion, please either use the "Issues" section of this repository, or send me a message on Discord: Westbourne#6012
