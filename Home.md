@@ -12,7 +12,7 @@ Current Minecraft Compatibility: 1.16.5 (Spigot & CraftBukkit Servers)
 
 This is a Daily Rewards plugin designed for Minecraft: Java Edition servers. It provides a method to reward players for logging in daily, with escalating rewards depending on how many days they log in during a particular week.
 
-The rewards are fully customisable, currently supporting vanilla items, economy (through vault) and server commands (e.g giving a player crate keys). A detailed description of the customisation can be found on the Customisation page.
+The rewards are fully customisable, currently supporting vanilla items, economy (through vault) and server commands (e.g giving a player crate keys). A detailed description of the customisation can be found on the Configuration Format page.
 
 **Commands**
 
