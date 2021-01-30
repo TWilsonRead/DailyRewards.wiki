@@ -30,27 +30,29 @@ Type denotes the type of reward that will be given to the player. Currently ther
 
 **Examples**
 
-[Example 1]
+[Item Example]
 
 Type: ITEM -- This tells the plugin that you want to give the player a vanilla item.  
 Item: IRON_INGOT -- This is a material from the bukkit materials list. This will be given to the player.  
 Amount: 64 -- This is how many of the item you want to give the player.  
 Description: Iron Ingots -- This formulates part of the confirmation message players receive.  
 
-[Example 2] 
-Type: ECONOMY -- This tells the plugin that you want to give the player money.
-Item: 500 -- This is the amount of money to give them. 
-Amount: 500 -- This is the amount shown on the confirmation message players receive.
-Description: Economy -- This formulates part of the confirmation message players receive.
+[Economy Example] 
 
-[Example 3]
-For this example, we assume that on your server, the command to give a player a crate key is:
-`/givekey [KeyType] [Player] [Amount]`
-`/givekey legendary_crate Westbourne 64`
-Note: You do NOT need to specify the player, this is done automatically by the plugin.
-Type: COMMAND_CRATEKEY -- This tells the plugin you want to run a command that gives the player a cratekey
-Item: givekey legendary_crate -- This tells the plugin the first 2 arguments of the command.
-Amount: 64 -- This tells the plugin the last argument of the command
+Type: ECONOMY -- This tells the plugin that you want to give the player money.  
+Item: 500 -- This is the amount of money to give them.  
+Amount: 500 -- This is the amount shown on the confirmation message players receive.  
+Description: Economy -- This formulates part of the confirmation message players receive.  
+
+[Crate Key Example]
+
+For this example, we assume that on your server, the command to give a player a crate key is:  
+`/givekey [KeyType] [Player] [Amount]`  
+`/givekey legendary_crate Westbourne 64`  
+Note: You do NOT need to specify the player, this is done automatically by the plugin.  
+Type: COMMAND_CRATEKEY -- This tells the plugin you want to run a command that gives the player a cratekey.  
+Item: givekey legendary_crate -- This tells the plugin the first 2 arguments of the command.  
+Amount: 64 -- This tells the plugin the last argument of the command.  
 Description: Legendary Crate Keys -- This formulates part of the confirmation message players receive.
 
 **Further Information**
