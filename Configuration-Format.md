@@ -57,7 +57,7 @@ Description: Legendary Crate Keys -- This formulates part of the confirmation me
 
 **Further Information**
 
-* This plugin was designed by Westbourne - specifically for Mistylands (Server IP: Mistylands.net).
+* This plugin was designed by Westbourne.
 * Do not change the number of lines in this file, the plugin requires the information in specific places.
 * Please only change the information after the colon (:) on each line.
 * Do not put extra leading/trailing spaces before/after your entries. (1 space only between : and YourEntry).
