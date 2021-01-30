@@ -31,9 +31,13 @@ Type denotes the type of reward that will be given to the player. Currently ther
 **Examples**
 
 [Example 1]
+
 Type: ITEM -- This tells the plugin that you want to give the player a vanilla item.
+
 Item: IRON_INGOT -- This is a material from the bukkit materials list. This will be given to the player.
+
 Amount: 64 -- This is how many of the item you want to give the player.
+
 Description: Iron Ingots -- This formulates part of the confirmation message players receive.
 
 [Example 2] 
