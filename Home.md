@@ -25,7 +25,7 @@ The rewards are fully customisable, currently supporting vanilla items, economy 
 
 **Installing the Plugin**
 
-Download the DailyRewards.zip and place both the DailyRewards folder (containing the config file) and DailyRewards.jar in the plugin folder of your minecraft server. Other folders/files will be created in the DailyRewards folder at runtime.
+Download the [DailyRewards.zip](https://github.com/TWilsonRead/DailyRewards/blob/master/target/DailyRewards.zip) and place both the DailyRewards folder (containing the config file) and DailyRewards.jar in the plugin folder of your minecraft server. Other folders/files will be created in the DailyRewards folder at runtime.
 
 The configuration file is setup with default values - be sure to change this if you want your own values, but please follow the formatting instructions.
 
