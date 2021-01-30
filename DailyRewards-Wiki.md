@@ -18,7 +18,7 @@ The rewards are fully customisable, currently supporting vanilla items, economy 
 * '/dailyrewards claim' - Claim today's daily reward.
 * '/dailyrewards status' - Display how many days you have logged in this week, and the date of your next reward due.
 
-[[https://github.com/TWilsonRead/DailyRewards/Capture.PNG]]
+![](https://github.com/TWilsonRead/DailyRewards/Capture.PNG)
 
 **Installing the Plugin**
 
