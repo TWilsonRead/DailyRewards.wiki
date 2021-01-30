@@ -14,8 +14,8 @@ The rewards are fully customisable, currently supporting vanilla items, economy 
 
 **Commands**
 
-'/dailyrewards claim' - Claim today's daily reward.
-'/dailyrewards status' - Display how many days you have logged in this week, and the date of your next reward due.
+* '/dailyrewards claim' - Claim today's daily reward.
+* '/dailyrewards status' - Display how many days you have logged in this week, and the date of your next reward due.
 
 **Installing the Plugin**
 
