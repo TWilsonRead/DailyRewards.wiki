@@ -12,6 +12,11 @@ This is a Daily Rewards plugin designed for Minecraft: Java Edition servers. It 
 
 The rewards are fully customisable, currently supporting vanilla items, economy (through vault) and server commands (e.g giving a player crate keys). A detailed description of the customisation can be found in the config file.
 
+**Commands**
+
+'/dailyrewards claim - Claim today's daily reward.'
+'/dailyrewards status - Display how many days you have logged in this week, and the date of your next reward due.'
+
 **Installing the Plugin**
 
 Download the DailyRewards.zip and place both the DailyRewards folder (containing the config file) and DailyRewards.jar in the plugin folder of your minecraft server. Other folders/files will be created in the DailyRewards folder at runtime.
