@@ -11,7 +11,7 @@ Current Minecraft Compatibility: 1.16.5 (Spigot & CraftBukkit Servers)
 
 This is a Daily Rewards plugin designed for Minecraft: Java Edition servers. It provides a method to reward players for logging in daily, with escalating rewards depending on how many days they log in during a particular week.
 
-The rewards are fully customisable, currently supporting vanilla items, economy (through vault) and server commands (e.g giving a player crate keys). A detailed description of the customisation can be found in the config file.
+The rewards are fully customisable, currently supporting vanilla items, economy (through vault) and server commands (e.g giving a player crate keys). A detailed description of the customisation can be found on the Customisation page.
 
 **Commands**
 
@@ -24,7 +24,7 @@ The rewards are fully customisable, currently supporting vanilla items, economy 
 
 Download the DailyRewards.zip and place both the DailyRewards folder (containing the config file) and DailyRewards.jar in the plugin folder of your minecraft server. Other folders/files will be created in the DailyRewards folder at runtime.
 
-The configuration file is setup with default values - be sure to change this if you want your own values, but please follow the formatting instructions available in the plugins.
+The configuration file is setup with default values - be sure to change this if you want your own values, but please follow the formatting instructions.
 
 By default, players will not have permissions. They need permission "DailyRewards.dailyrewards" to use the basic commands. There are currently no admin-only commands in this plugin.
 
