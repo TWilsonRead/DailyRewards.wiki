@@ -18,6 +18,8 @@ The rewards are fully customisable, currently supporting vanilla items, economy 
 * '/dailyrewards claim' - Claim today's daily reward.
 * '/dailyrewards status' - Display how many days you have logged in this week, and the date of your next reward due.
 
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/144338148_418495866095584_3031821829732372057_n.png?_nc_cat=105&ccb=2&_nc_sid=58c789&_nc_ohc=qPbKu5R0hRsAX97EiSS&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=8f88a075f94b1d6f3fc8d9e796f911da&oe=603AA021)
+
 **Installing the Plugin**
 
 Download the DailyRewards.zip and place both the DailyRewards folder (containing the config file) and DailyRewards.jar in the plugin folder of your minecraft server. Other folders/files will be created in the DailyRewards folder at runtime.
