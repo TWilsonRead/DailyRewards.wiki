@@ -7,8 +7,6 @@ Current Minecraft Compatibility: 1.16.5 (Spigot & CraftBukkit Servers)
 * 30/Jan/21 - Released DailyRewards Wiki
 * 29/Jan/21 - Released Version 1.0
 
-<blockquote class="imgur-embed-pub" lang="en" data-id="a/YTxWWQS" data-context="false" ><a href="//imgur.com/a/YTxWWQS"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
-
 **About this Plugin**
 
 This is a Daily Rewards plugin designed for Minecraft: Java Edition servers. It provides a method to reward players for logging in daily, with escalating rewards depending on how many days they log in during a particular week.
@@ -19,6 +17,8 @@ The rewards are fully customisable, currently supporting vanilla items, economy 
 
 * '/dailyrewards claim' - Claim today's daily reward.
 * '/dailyrewards status' - Display how many days you have logged in this week, and the date of your next reward due.
+
+`<blockquote class="imgur-embed-pub" lang="en" data-id="a/YTxWWQS" data-context="false" ><a href="//imgur.com/a/YTxWWQS"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
 
 **Installing the Plugin**
 
