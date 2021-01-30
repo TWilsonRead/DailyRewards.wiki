@@ -30,8 +30,14 @@ The configuration file is setup with default values - be sure to change this if 
 
 By default, players will not have permissions. They need permission "DailyRewards.dailyrewards" to use the basic commands. There are currently no admin-only commands in this plugin.
 
+The plugin will automatically create the DailyRewards folder and DailyRewards.txt file if they do not already exist.
+
+If you ever want to reset the player data, simply delete the DailyRewards.txt file from the DailyRewards folder.
+
 **Future Development**
 
 This plugin is in no way perfect. There are certain limitations that you will face, such as some rewards (such as XP) not being currently accepted. I hope to address these in future updates, once I know what server owners want to add.
+
+I am also hoping to add admin commands to reset a certain player's rewards, set a player's login streak etc. so that these can all be "hotfixed".
 
 If you encounter any bugs, crashes, limitations, or want to put forward a suggestion, please either use the "Issues" section of this repository, or send me a message on Discord: Westbourne#6012
