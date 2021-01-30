@@ -5,7 +5,8 @@ Current Minecraft Compatibility: 1.16.5 (Spigot & CraftBukkit Servers)
 **Changelog**
 
 * 30/Jan/21 - Released DailyRewards Wiki
-* 29/Jan/21 - Released Version 1.0
+* 29/Jan/21 - Released Version 1.1
+* 28/Jan/21 - Uploaded Project to Github (Version 1.0)
 
 **About this Plugin**
 
